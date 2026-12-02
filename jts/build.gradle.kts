@@ -37,7 +37,7 @@ dependencies {
     // The caller's JTS (or GeoTools') version wins: this is the API it needs, not a version it forces.
     api("org.locationtech.jts:jts-core:1.20.0")
 
-    testImplementation(platform("org.junit:junit-bom:5.14.4"))
+    testImplementation(platform("org.junit:junit-bom:5.14.5"))
     testImplementation("org.junit.jupiter:junit-jupiter")
     testRuntimeOnly("org.junit.platform:junit-platform-launcher")
 }
